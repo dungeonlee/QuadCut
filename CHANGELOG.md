@@ -10,6 +10,24 @@ Each version is given in Chinese first, then in English, entry by entry. Install
 
 ---
 
+## 1.8.5.2 — 2026-12-03
+
+### 中文
+
+**修**
+
+- 从别的程序点回 QuadCut 时，第一下只要选中指针下的那一个文件（以前第一下只激活窗口，还要再点一次；落在文件夹上更会被算成双击的第二击、直接打开）
+- 删不掉时的提示框会把失败的文件名全列出来，长到按钮被挤出屏幕、关都关不掉 —— 现在只写原因 + 最多 5 个名字（完整清单进日志），并给一条「永久删除」的出路（U 盘 / 外置盘常见，不进废纸篓、不可撤销）
+
+### English
+
+**Fixed**
+
+- Clicking back into QuadCut from another app now selects the item under the pointer on the first click (it used to only activate the window, requiring a second click; on a folder that second click counted as a double-click and opened it)
+- The "couldn't move to Trash" alert listed every failed filename until its buttons were pushed off-screen and it couldn't be closed — it now shows the reason plus at most five names (the full list goes to the log) and offers a "Delete Permanently" path for USB / external volumes, which never reach the Trash and cannot be undone
+
+---
+
 ## 1.8.5.1 — 2026-11-26
 
 ### 中文
