@@ -8,6 +8,42 @@ Only released versions are listed. QuadCut's first public release was 1.8.1; not
 
 Each version is given in Chinese first, then in English, entry by entry. Installers are attached to the corresponding Release.
 
+## 1.9 — 2026-12-15
+
+### 中文
+
+**新增**
+
+- 地址栏路径可分段点击：点任意一段直接进入那个目录，点后面的空白才进入编辑（全选方便复制粘贴）；不再只能整条编辑地址
+- 快捷栏 / 预览栏可互换两侧：预览栏改为整窗独占一边、上下贯通，永远在快捷栏对面；跟随活动格显示内容，宽度范围与快捷栏一致
+- 新增「暖砂」「淡粉」两套主题，并把原来的绿色系整体提亮为「淡绿」；标题栏主题色点同步改用淡粉彩
+
+**改进**
+
+- 主题整体改为淡色系：去掉大片深色实心块，改成淡底 + 深墨字，选中的区分只是很淡的一档深浅变化
+
+**修**
+
+- AI 图提示词 / 模型解析：自定义模型节点（如 `MicModelBrowser` 的 `model_name`）也能读出主模型，不再显示「—」
+
+### English
+
+**Added**
+
+- Clickable address-bar path segments: click any segment to jump to that folder; click the blank area after the path to edit (selects all for easy copy/paste)
+- The Preview panel is now a single full-height panel on the window edge opposite the sidebar, following the active pane; it can be resized within the same range as the sidebar
+- Two new themes, Sand and Blossom, plus a lighter Mint palette for the former green theme; titlebar theme dots were softened to match
+
+**Improved**
+
+- All themes now use a light palette: no large dark solid blocks, dark-ink text on pale fills, with only a subtle step between base and selected fills
+
+**Fixed**
+
+- AI image prompt/model parsing now recognizes custom model loader nodes (e.g. `MicModelBrowser.model_name`) instead of showing a dash
+
+---
+
 ---
 
 ## 1.8.5.2 — 2026-12-03
