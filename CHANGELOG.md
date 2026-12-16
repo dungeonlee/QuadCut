@@ -8,6 +8,22 @@ Only released versions are listed. QuadCut's first public release was 1.8.1; not
 
 Each version is given in Chinese first, then in English, entry by entry. Installers are attached to the corresponding Release.
 
+## 1.9.1 — 2026-12-16
+
+### 中文
+
+**修**
+
+- 启动时格子内容空白、地址栏和工具条跑到格子中间：固定工具条与地址栏高度，内容区不再依赖 NSSplitView 铺满
+
+### English
+
+**Fixed**
+
+- On launch, pane contents were blank and the address bar and toolbar could end up in the middle of the pane; toolbar and address bar now have fixed heights and the content area no longer relies on an NSSplitView to fill
+
+---
+
 ## 1.9 — 2026-12-15
 
 ### 中文
