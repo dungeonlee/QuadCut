@@ -8,6 +8,24 @@ Only released versions are listed. QuadCut's first public release was 1.8.1; not
 
 Each version is given in Chinese first, then in English, entry by entry. Installers are attached to the corresponding Release.
 
+## 1.9.2 — 2026-12-24
+
+### 中文
+
+**修**
+
+- 复制 / 剪切后到桌面、访达或其它程序里粘贴不了：现在同时把文件 URL 写进系统剪贴板，外部程序可以直接粘贴；反过来在访达等程序里复制的文件，QuadCut 里也能粘贴
+- 剪切后在外部程序里粘贴按复制处理（保留源文件），粘回 QuadCut 仍是移动；外部复制改写了剪贴板时，过期的待剪切标记会自动清除
+
+### English
+
+**Fixed**
+
+- Copy / cut couldn't be pasted in Finder, Desktop or other apps: file URLs are now also written to the system pasteboard, so other apps can paste directly; files copied in Finder or other apps can now be pasted into QuadCut as well
+- Pasting a QuadCut cut into another app copies the files (sources kept), while pasting back into QuadCut still moves them; stale cut marks are cleared when another app replaces the clipboard
+
+---
+
 ## 1.9.1 — 2026-12-16
 
 ### 中文
